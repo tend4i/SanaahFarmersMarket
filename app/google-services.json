@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "780529573859",
+    "firebase_url": "https://sanaa-613c6-default-rtdb.firebaseio.com",
+    "project_id": "sanaa-613c6",
+    "storage_bucket": "sanaa-613c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780529573859:android:34408268b4e1a18a17cad6",
+        "android_client_info": {
+          "package_name": "com.example.sanaah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd1vDdEgsjNl-33cqoTpnK9U-NVeMFzK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
